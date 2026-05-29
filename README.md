@@ -78,6 +78,12 @@ Username: ryanc
 Password: productcatalog
 ```
 
+Open Django Admin:
+
+```text
+http://127.0.0.1:8000/admin/
+```
+
 ---
 
 ## 6. Start the Development Server
@@ -90,12 +96,6 @@ Open the application:
 
 ```text
 http://127.0.0.1:8000/
-```
-
-Open Django Admin:
-
-```text
-http://127.0.0.1:8000/admin/
 ```
 
 ---
